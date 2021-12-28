@@ -1,6 +1,6 @@
 ## Maintenance
 
-* [ ] [The Snapcraft Forum](https://forum.snapcraft.io)
+* [x] [The Snapcraft Forum](https://forum.snapcraft.io/t/call-for-testing-grcs-dns-benchmark/28087)
 * [ ] [Reddit r/ubuntu subreddit](https://www.reddit.com/r/Ubuntu)
 
 ## Call for testing: GRC's DNS Benchmark
