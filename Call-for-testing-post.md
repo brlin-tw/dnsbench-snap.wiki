@@ -25,8 +25,9 @@ or, in a terminal:
 ## What to test
 
 * Can you properly launch the application?
+* Can you properly run a benchmark test?
 * (Other things you want to test.)
-* Do you notice any problems during running the application?
+* Do you notice any problems during the running of the application?
 
 ## How to contribute
 
