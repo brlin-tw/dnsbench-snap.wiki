@@ -5,7 +5,7 @@
 
 ## Call for testing: GRC's DNS Benchmark
 
-I would like to announce a call for testing for the GRC's DNS Benchmark snap.  GRC's DNS Benchmark is a unique, comprehensive, accurate & free utility to determine the exact performance of local and remote DNS nameservers.
+I would like to announce a call for testing for [the GRC's DNS Benchmark snap](https://snapcraft.io/dnsbench).  [GRC's DNS Benchmark](https://www.grc.com/dns/benchmark.htm) is a unique, comprehensive, accurate & free utility to determine the exact performance of local and remote DNS nameservers.
 
 ![Screenshot](https://cdn.statically.io/gh/brlin-tw/dnsbench-snap/d4f5dbe5/snap/local/screenshots/nameservers-view-benchmark-completed.png)
 
